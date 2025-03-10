@@ -1,1 +1,1 @@
-Foofoo
+[Foofoo](a/b)
